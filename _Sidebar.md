@@ -1,11 +1,7 @@
 ## Installation and usage
 
  * [[Installing Sodium|Installing-Sodium]]
- * [Sodium video settings](#sodium-video-settings)
-    * [General](#general)
-    * [Quality](#quality)
-    * [Performance](#performance)
-    * [Advanced](#advanced)
+ * [[Sodium video settings|Sodium-video-settings]]
   
 ## Troubleshooting
 

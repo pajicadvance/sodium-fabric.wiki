@@ -7,12 +7,12 @@
 
  * [[Problems with NVIDIA|Problems-with-NVIDIA]]
  * [[Common issues and how to fix them|Common-issues-and-how-to-fix-them]]
-    * [Mods that utilize the Fabric Rendering API do not work correctly with Sodium](#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium)
-    * [Game freezes at the Mojang logo on Intel HD Graphics](#game-freezes-at-the-mojang-logo-on-intel-hd-graphics)
+    * [[Mods that utilize the Fabric Rendering API do not work correctly with Sodium|Common-issues-and-how-to-fix-them#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium]]
+    * [[Game freezes at the Mojang logo on Intel HD Graphics|Common-issues-and-how-to-fix-them#game-freezes-at-the-mojang-logo-on-intel-hd-graphics]]
  * [[Known issues which don't have a fix (yet)|Known-issues-which-don't-have-a-fix-(yet)]]
-    * [Transparent objects do not render properly](#transparent-objects-do-not-render-properly)
-    * [Terrain flickers when breaking blocks on some Intel integrated graphics](#terrain-flickers-when-breaking-blocks-on-some-intel-integrated-graphics)
-    * [Certain chunks disappear and reappear at certain angles](#certain-chunks-disappear-and-reappear-at-certain-angles)
+    * [[Transparent objects do not render properly|Known-issues-which-don't-have-a-fix-(yet)#transparent-objects-do-not-render-properly]]
+    * [[Terrain flickers when breaking blocks on some Intel integrated graphics|Known-issues-which-don't-have-a-fix-(yet)#terrain-flickers-when-breaking-blocks-on-some-intel-integrated-graphics]]
+    * [[Certain chunks disappear and reappear at certain angles|Known-issues-which-don't-have-a-fix-(yet)#certain-chunks-disappear-and-reappear-at-certain-angles]]
   
 ## Support
 
@@ -23,6 +23,6 @@
  * [[Optimization mods|Optimization-mods]]
  * [[Sodium add-on mods|Sodium-add-on-mods]]
  * [[OptiFine feature parity mods|Optifine-feature-parity-mods]]
-    * [[Shaders|Shaders]]
-    * [[Resource pack features|Resource-pack-features]]
-    * [[Other features|Other-features]]
+    * [[Shaders|Optifine-feature-parity-mods#shaders]]
+    * [[Resource pack features|Optifine-feature-parity-mods#Resource-pack-features]]
+    * [[Other features|Optifine-feature-parity-mods#Other-features]]

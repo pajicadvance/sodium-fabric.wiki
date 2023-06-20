@@ -12,7 +12,7 @@ If you encounter any issues when using these mods with Sodium, **make sure that 
 
 ## Resource pack features
 
-**IMPORTANT:** In order to use mods from this section alongside Sodium, you **must have [Indium](https://modrinth.com/mod/indium) installed**. Read on why this is required [here](#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium).
+**IMPORTANT:** In order to use mods from this section alongside Sodium, you **must have [Indium](https://modrinth.com/mod/indium) installed**. Read on why this is required [[here|Common-issues-and-how-to-fix-them#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium]].
 
 * **[Continuity](https://modrinth.com/mod/continuity)**
 

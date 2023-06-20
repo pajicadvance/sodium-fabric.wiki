@@ -1,4 +1,4 @@
-**Installation and usage**
+# Installation and usage
 
  * [Installing Sodium](#installing-sodium)
     * [Official Minecraft launcher](#official-minecraft-launcher)
@@ -9,7 +9,7 @@
     * [Performance](#performance)
     * [Advanced](#advanced)
   
-  **Troubleshooting**
+  # Troubleshooting
   * [Problems with NVIDIA](#problems-with-nvidia)
   * [Common issues and how to fix them](#common-issues-and-how-to-fix-them)
      * [Mods that utilize the Fabric Rendering API do not work correctly with Sodium](#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium)
@@ -19,10 +19,10 @@
      * [Terrain flickers when breaking blocks on some Intel integrated graphics](#terrain-flickers-when-breaking-blocks-on-some-intel-integrated-graphics)
      * [Certain chunks disappear and reappear at certain angles](#certain-chunks-disappear-and-reappear-at-certain-angles)
   
-  **Support**
+  # Support
 * [How and where to ask for support](#general-guidelines-when-asking-for-support)
   
- **Recommended mods**
+ # Recommended mods
   
   * [Optimization mods](#optimization-mods)
   * [Sodium add-on mods](#sodium-add-on-mods)

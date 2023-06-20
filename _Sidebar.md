@@ -1,8 +1,8 @@
 ## Installation and usage
 
- * [Installing Sodium](#installing-sodium)
-    * [Official Minecraft launcher](#official-minecraft-launcher)
-    * [Prism Launcher](#prism-launcher)
+ * [[Installing Sodium|Installing-Sodium]]
+    * [[Official Minecraft launcher|Installing-Sodium#official-minecraft-launcher]]
+    * [[Prism Launcher|Installing-Sodium#prism-launcher]]
  * [Sodium video settings](#sodium-video-settings)
     * [General](#general)
     * [Quality](#quality)

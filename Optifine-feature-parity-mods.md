@@ -2,15 +2,15 @@
 
 If you encounter any issues when using these mods with Sodium, **make sure that the problem is actually caused by Sodium before reporting the issue to us.**
 
-## OptiFine feature parity mods
+# OptiFine feature parity mods
 
-### Shaders
+## Shaders
 
 * **[Iris Shaders](https://modrinth.com/mod/iris)**
 
   Allows you to use OptiFine shader packs with Sodium.
 
-### Resource pack features
+## Resource pack features
 
 **IMPORTANT:** In order to use mods from this section alongside Sodium, you **must have [Indium](https://modrinth.com/mod/indium) installed**. Read on why this is required [here](#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium).
 
@@ -30,7 +30,7 @@ If you encounter any issues when using these mods with Sodium, **make sure that 
 
   Adds support for Custom Colors.
 
-### Other features
+## Other features
 
 * **[Zoomify](https://modrinth.com/mod/zoomify)** or **[Ok Zoomer](https://modrinth.com/mod/ok-zoomer)**
 

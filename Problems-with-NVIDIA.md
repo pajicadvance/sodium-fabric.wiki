@@ -6,8 +6,8 @@ An NVIDIA rep has seen the issue report and has filed an internal bug report at 
 
 ### What can you do as a user?
 
-If you are using Sodium on an NVIDIA graphics card with the latest drivers installed, and you are not experiencing any of the issues mentioned above, then congratulations, you're in the clear!
+In order to avoid the issues mentioned above, you **MUST** install the latest version of the [NVIDIA Graphics Driver](https://www.nvidia.com/Download/index.aspx?lang=en-us) (536.23 or newer) **AND** use a third party launcher (we recommend [Prism Launcher](https://prismlauncher.org/)).
 
-If you are using Sodium version 0.4.7 and above, and are experiencing some of the issues mentioned above, then your only option of getting rid of the problem is to downgrade your graphics card driver to a version before 526.47, or just not use Sodium until the problem gets resolved.
+**Using either the official Minecraft launcher or the CurseForge launcher WILL NOT WORK!**
 
-More information can be found in the [GitHub issue report](https://github.com/CaffeineMC/sodium-fabric/issues/1486).
+More information can be found in the following GitHub issue reports: [#1816](https://github.com/CaffeineMC/sodium-fabric/issues/1816), [#1830](https://github.com/CaffeineMC/sodium-fabric/issues/1830).

@@ -5,7 +5,7 @@
   
 ## Troubleshooting
 
- * [[Problems with NVIDIA|Driver-compatibility]]
+ * [[Driver compatibility|Driver-compatibility]]
  * [[Common issues and how to fix them|Common-issues-and-how-to-fix-them]]
     * [[Mods that utilize the Fabric Rendering API do not work correctly with Sodium|Common-issues-and-how-to-fix-them#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium]]
     * [[Game freezes at the Mojang logo on Intel HD Graphics|Common-issues-and-how-to-fix-them#game-freezes-at-the-mojang-logo-on-intel-hd-graphics]]

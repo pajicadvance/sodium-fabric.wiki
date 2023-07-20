@@ -4,6 +4,10 @@ If you encounter any issues when using these mods with Sodium, **make sure that 
 
 ## Sodium add-on mods
 
+* **[Indium](https://modrinth.com/mod/indium)**
+
+  Adds support for Fabric Rendering API to Sodium.
+
 * **[Sodium Extra](https://modrinth.com/mod/sodium-extra)**
 
   Aims to bring most of OptiFine's eye-candy options to Sodium; in addition to providing some features such as visual bug fixes and other performance options that are not yet available on Sodium.

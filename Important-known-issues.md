@@ -6,18 +6,18 @@
 
 More information can be found in the [GitHub issue report](https://github.com/CaffeineMC/sodium-fabric/issues/38).
 
-## Terrain flickers when breaking blocks on some Intel integrated graphics
+## Mods that utilize the Fabric Rendering API do not work correctly with Sodium
 
-**Problem:** On some Intel graphics products, the terrain flickers momentarily after a chunk update occurs, or there is consistent flickering in certain chunks.
+**Problem:** Sodium does not support the Fabric Rendering API, and using mods that utilize it with Sodium causes visual corruption and crashes.
 
-**Status:** Unfortunately, there is no way of knowing what exactly is causing this issue, so fixing it is impossible at the moment.
+**Status:** The current workaround is to install [Indium](https://modrinth.com/mod/indium), an add-on for Sodium that provides support for the Fabric Rendering API. Integrated support for the Fabric Rendering API will be available in a future version of Sodium.
 
-More information can be found in the [GitHub issue report](https://github.com/CaffeineMC/sodium-fabric/issues/869).
+More information can be found in the [GitHub issue report](https://github.com/CaffeineMC/sodium-fabric/issues/5).
 
 ## Certain chunks disappear and reappear at certain angles
 
 **Problem:** Due to inaccuracies in Sodium's chunk culling algorithm, some chunks may disappear and reappear even when they are in the player's viewpoint.
 
-**Status:** A fix for this problem is currently in the works.
+**Status:** A fix for this problem will be included with the release of Sodium 0.5.
 
 More information can be found in the [GitHub issue report](https://github.com/CaffeineMC/sodium-fabric/issues/872).

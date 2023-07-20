@@ -5,7 +5,7 @@
   
 ## Troubleshooting
 
- * [[Driver compatibility|Driver-compatibility]]
+ * [[GPU driver compatibility|Driver-compatibility]]
     * [[NVIDIA|Driver-compatibility#nvidia-gpus]]
     * [[Intel|Driver-compatibility#intel-gpus]]
     * [[AMD|Driver-compatibility#amd-gpus]]

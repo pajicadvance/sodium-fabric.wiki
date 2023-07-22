@@ -1,6 +1,6 @@
 # Disclaimer
 
-If you encounter any issues when using these mods with Sodium (with the exception of Lithium), **make sure that the problem is actually caused by Sodium before reporting the issue to us.**
+Keep in mind that these are **third-party mods**, and as such, **we do not provide support for them**. If you encounter any issues when using these mods with Sodium (with the exception of Lithium), **make sure that the problem is actually caused by Sodium before reporting the issue to us.**
 
 ## Optimization mods
 

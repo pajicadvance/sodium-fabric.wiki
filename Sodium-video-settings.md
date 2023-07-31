@@ -39,10 +39,6 @@ The other options under the Quality tab should really only be toned down as a la
   | 12 threads | 6 threads |
   | 16+ threads | 10 threads |
 
-- **Always Defer Chunk Updates**
-
-  This option is provided as a way of increasing performance on old systems with integrated graphics or very slow graphics cards. However, it can cause visual updates caused by placing blocks and other interactions to not happen immediately, so if you experience a lot of visual lag, you should turn this option off.
-
 Unless you know exactly what you're doing, the options in the Performance tab should be left to default.
 
 ## Advanced

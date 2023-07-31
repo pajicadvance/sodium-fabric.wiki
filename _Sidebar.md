@@ -12,7 +12,6 @@
  * [[Important known issues|Important-known-issues]]
     * [[Transparent objects do not render properly|Important-known-issues#transparent-objects-do-not-render-properly]]
     * [[Mods that utilize the Fabric Rendering API do not work correctly with Sodium|Important-known-issues#mods-that-utilize-the-fabric-rendering-api-do-not-work-correctly-with-sodium]]
-    * [[Certain chunks disappear and reappear at certain angles|Important-known-issues#certain-chunks-disappear-and-reappear-at-certain-angles]]
   
 ## Support
 

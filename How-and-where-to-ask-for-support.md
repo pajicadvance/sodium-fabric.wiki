@@ -16,7 +16,7 @@ If you cannot find your problem listed in the Troubleshooting section above, the
 
 ## Opening an issue report at our GitHub repository
 
-Go to our [GitHub issue tracker](https://github.com/CaffeineMC/sodium-fabric/issues) and open a new issue. Select the appropriate template for the kind of report you're making.
+Go to our [GitHub issue tracker](https://github.com/CaffeineMC/sodium-fabric/issues) and open a new issue. Select the appropriate template for the kind of report you're making. Make sure to fill all the required fields in the issue template, otherwise your issue report will be closed as invalid.
 
 ## Opening a support thread at our Discord server
 
